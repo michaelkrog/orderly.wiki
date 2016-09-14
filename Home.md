@@ -3,7 +3,7 @@ Welcome to the orderly wiki!
 This project contains micros services for:
 * __units__ (Congregations, Groups, Circuits etc.)
 * __accounts__ (Persons)
-* __broadcasts__ (Live streaming)
+* __broadcasts__ (Streaming Sessions)
 * __events__ (System events)
 * __activities__ (Meetings, Meeting for Field Service etc.)
 * __messages__ (Chat messages)
